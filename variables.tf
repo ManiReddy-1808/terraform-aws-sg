@@ -1,13 +1,13 @@
 variable "project" {
-  type = string
+    type = string
 }
 
 variable "environment" {
-  type = string
+    type = string
 }
 
 variable "sg_name" {
-  type = string
+    type = string
 }
 
 variable "vpc_id" {
@@ -15,6 +15,6 @@ variable "vpc_id" {
 }
 
 variable "sg_tags" {
-  type = map
-  default = {}
+    type = map
+    default = {}
 }
